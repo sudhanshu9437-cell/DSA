@@ -14,15 +14,18 @@
  * }
  */
 class Solution {
+    static int max;
     public static int levels(TreeNode root){
         if(root == null) return 0;
-        return 1+Math.max(levels(root.left),levels(root.right));
+        int lst = levels(root.left);
+        int rst = levels(root.right);
+        max = Math.max(max, lst+rst);
+        return 1+Math.max(lst,rst);
     }
     public int diameterOfBinaryTree(TreeNode root) {
         if(root==null) return 0;
-        int a = levels(root.left)+levels(root.right);
-        int b = diameterOfBinaryTree(root.left);
-        int c = diameterOfBinaryTree(root.right);
-        return Math.max(a,Math.max(b,c));
+        max = 0;
+        levels(root);
+        return max;
     }
 }
