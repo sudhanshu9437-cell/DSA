@@ -14,14 +14,7 @@
  * }
  */
 class Solution {
-    public static int levels(TreeNode root){
-        if(root == null) return 0;
-        int lst = levels(root.left);
-        int rst = levels(root.right);
-        return 1+Math.max(lst,rst);
-    }
     public List<Integer> rightSideView(TreeNode root) {
-        int l = levels(root);
         List<Integer> ans = new ArrayList<>();
         Queue<TreeNode> q = new LinkedList<>();
         if(root == null) return ans;
