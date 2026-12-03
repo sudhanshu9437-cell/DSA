@@ -14,15 +14,18 @@
  * }
  */
 class Solution {
+    static boolean flag;
     public static int levels(TreeNode root){
         if(root == null) return 0;
-        return 1+Math.max(levels(root.left),levels(root.right));
+        int lst = levels(root.left);
+        int rst = levels(root.right);
+        if(Math.abs(lst-rst)>1) flag = false;
+        return 1+Math.max(lst, rst);
     }
     public boolean isBalanced(TreeNode root) {
         if(root == null) return true;
-        int lst = levels(root.left);
-        int rst = levels(root.right);
-        if(Math.abs(lst-rst)>1) return false;
-        return isBalanced(root.left) && isBalanced(root.right);
+        flag = true;
+        levels(root);
+        return flag;
     }
 }
