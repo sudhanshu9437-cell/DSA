@@ -33,6 +33,7 @@ class Solution {
         return root;
     }
     public TreeNode buildTree(int[] preorder, int[] inorder) {
+        i = 0;
         TreeNode root = myTree(preorder, inorder, 0, inorder.length-1);
         return root;
     }
