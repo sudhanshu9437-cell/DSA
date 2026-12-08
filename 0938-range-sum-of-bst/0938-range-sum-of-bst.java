@@ -16,9 +16,14 @@
 class Solution {
     public static void range(TreeNode root, int low, int high, List<Integer> arr){
         if(root == null) return;
-        if(root.val>=low && root.val<=high) arr.add(root.val);
-        range(root.left, low, high, arr);
-        range(root.right, low, high, arr);
+        if(root.val>=low && root.val<=high){
+            arr.add(root.val);
+            range(root.left, low, high, arr);
+            range(root.right, low, high, arr);
+        }
+        if(root.val<low) range(root.right, low, high, arr);
+        if(root.val>high) range(root.left, low, high, arr);
+        
     }
 
     public int rangeSumBST(TreeNode root, int low, int high) {
