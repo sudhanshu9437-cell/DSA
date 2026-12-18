@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/sudhanshu9437-cell/DSA/tree/master/0202-happy-number) |
 | [0973-k-closest-points-to-origin](https://github.com/sudhanshu9437-cell/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sudhanshu9437-cell/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Recursion
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sudhanshu9437-cell/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sudhanshu9437-cell/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0202-happy-number](https://github.com/sudhanshu9437-cell/DSA/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/sudhanshu9437-cell/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/sudhanshu9437-cell/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/sudhanshu9437-cell/DSA/tree/master/0387-first-unique-character-in-a-string) |
@@ -350,6 +352,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/sudhanshu9437-cell/DSA/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sudhanshu9437-cell/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0658-find-k-closest-elements](https://github.com/sudhanshu9437-cell/DSA/tree/master/0658-find-k-closest-elements) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/sudhanshu9437-cell/DSA/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
