@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sudhanshu9437-cell/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sudhanshu9437-cell/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0202-happy-number](https://github.com/sudhanshu9437-cell/DSA/tree/master/0202-happy-number) |
+| [0205-isomorphic-strings](https://github.com/sudhanshu9437-cell/DSA/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/sudhanshu9437-cell/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/sudhanshu9437-cell/DSA/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/sudhanshu9437-cell/DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/sudhanshu9437-cell/DSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/sudhanshu9437-cell/DSA/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/sudhanshu9437-cell/DSA/tree/master/0257-binary-tree-paths) |
 | [0383-ransom-note](https://github.com/sudhanshu9437-cell/DSA/tree/master/0383-ransom-note) |
