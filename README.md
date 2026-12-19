@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/sudhanshu9437-cell/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/sudhanshu9437-cell/DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/sudhanshu9437-cell/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0771-jewels-and-stones](https://github.com/sudhanshu9437-cell/DSA/tree/master/0771-jewels-and-stones) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/sudhanshu9437-cell/DSA/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/sudhanshu9437-cell/DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 ## String
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/sudhanshu9437-cell/DSA/tree/master/0257-binary-tree-paths) |
 | [0383-ransom-note](https://github.com/sudhanshu9437-cell/DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/sudhanshu9437-cell/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0771-jewels-and-stones](https://github.com/sudhanshu9437-cell/DSA/tree/master/0771-jewels-and-stones) |
 ## Counting
 |  |
 | ------- |
