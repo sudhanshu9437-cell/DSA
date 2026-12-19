@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/sudhanshu9437-cell/DSA/tree/master/0007-reverse-integer) |
 | [0202-happy-number](https://github.com/sudhanshu9437-cell/DSA/tree/master/0202-happy-number) |
 | [0973-k-closest-points-to-origin](https://github.com/sudhanshu9437-cell/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sudhanshu9437-cell/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
