@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/0015-3sum) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sudhanshu9437-cell/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/sudhanshu9437-cell/DSA/tree/master/0085-maximal-rectangle) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sudhanshu9437-cell/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -347,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/0015-3sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/sudhanshu9437-cell/DSA/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/sudhanshu9437-cell/DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -370,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/0015-3sum) |
 | [0202-happy-number](https://github.com/sudhanshu9437-cell/DSA/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sudhanshu9437-cell/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sudhanshu9437-cell/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
