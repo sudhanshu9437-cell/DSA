@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/sudhanshu9437-cell/DSA/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/sudhanshu9437-cell/DSA/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/sudhanshu9437-cell/DSA/tree/master/0013-roman-to-integer) |
 | [0202-happy-number](https://github.com/sudhanshu9437-cell/DSA/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/sudhanshu9437-cell/DSA/tree/master/0204-count-primes) |
 | [0973-k-closest-points-to-origin](https://github.com/sudhanshu9437-cell/DSA/tree/master/0973-k-closest-points-to-origin) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/sudhanshu9437-cell/DSA/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/sudhanshu9437-cell/DSA/tree/master/0013-roman-to-integer) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/sudhanshu9437-cell/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sudhanshu9437-cell/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0202-happy-number](https://github.com/sudhanshu9437-cell/DSA/tree/master/0202-happy-number) |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/sudhanshu9437-cell/DSA/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/sudhanshu9437-cell/DSA/tree/master/0013-roman-to-integer) |
 | [0205-isomorphic-strings](https://github.com/sudhanshu9437-cell/DSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/sudhanshu9437-cell/DSA/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/sudhanshu9437-cell/DSA/tree/master/0257-binary-tree-paths) |
