@@ -6,6 +6,7 @@ class Solution {
         for(int i=0; i<13; i++){
             if(num == 0) break;
             int times = num/arr[i];
+            if(times == 0) continue;
             for(int j=0; j<times; j++){
                 sb.append(st[i]);
             }
