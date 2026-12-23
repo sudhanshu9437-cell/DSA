@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/sudhanshu9437-cell/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sudhanshu9437-cell/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0134-gas-station](https://github.com/sudhanshu9437-cell/DSA/tree/master/0134-gas-station) |
+| [0200-number-of-islands](https://github.com/sudhanshu9437-cell/DSA/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/sudhanshu9437-cell/DSA/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/sudhanshu9437-cell/DSA/tree/master/0219-contains-duplicate-ii) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/sudhanshu9437-cell/DSA/tree/master/0085-maximal-rectangle) |
+| [0200-number-of-islands](https://github.com/sudhanshu9437-cell/DSA/tree/master/0200-number-of-islands) |
 ## Design
 |  |
 | ------- |
@@ -242,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/sudhanshu9437-cell/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/sudhanshu9437-cell/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/sudhanshu9437-cell/DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/sudhanshu9437-cell/DSA/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/sudhanshu9437-cell/DSA/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sudhanshu9437-cell/DSA/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/sudhanshu9437-cell/DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -272,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/sudhanshu9437-cell/DSA/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/sudhanshu9437-cell/DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/sudhanshu9437-cell/DSA/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/sudhanshu9437-cell/DSA/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/sudhanshu9437-cell/DSA/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/sudhanshu9437-cell/DSA/tree/master/0617-merge-two-binary-trees) |
@@ -469,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/sudhanshu9437-cell/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/sudhanshu9437-cell/DSA/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
