@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/sudhanshu9437-cell/DSA/tree/master/0658-find-k-closest-elements) |
 | [0912-sort-an-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/sudhanshu9437-cell/DSA/tree/master/0973-k-closest-points-to-origin) |
+| [0994-rotting-oranges](https://github.com/sudhanshu9437-cell/DSA/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sudhanshu9437-cell/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1046-last-stone-weight](https://github.com/sudhanshu9437-cell/DSA/tree/master/1046-last-stone-weight) |
 | [1207-unique-number-of-occurrences](https://github.com/sudhanshu9437-cell/DSA/tree/master/1207-unique-number-of-occurrences) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0085-maximal-rectangle](https://github.com/sudhanshu9437-cell/DSA/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/sudhanshu9437-cell/DSA/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/sudhanshu9437-cell/DSA/tree/master/0994-rotting-oranges) |
 ## Design
 |  |
 | ------- |
@@ -283,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/sudhanshu9437-cell/DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0841-keys-and-rooms](https://github.com/sudhanshu9437-cell/DSA/tree/master/0841-keys-and-rooms) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/sudhanshu9437-cell/DSA/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [0994-rotting-oranges](https://github.com/sudhanshu9437-cell/DSA/tree/master/0994-rotting-oranges) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/sudhanshu9437-cell/DSA/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/sudhanshu9437-cell/DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Binary Tree
