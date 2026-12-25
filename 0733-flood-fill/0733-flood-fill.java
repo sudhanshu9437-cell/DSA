@@ -5,18 +5,17 @@ class Solution {
         int col = image[sr][sc];
         if(col==color) return image;
         Queue<int[]> q = new LinkedList<>();
-        int[][] gir = {{-1,0,0}, {1,0,0}, {0,-1,0}, {0,1,0}};
+        int[][] gir = {{-1,0}, {1,0}, {0,-1}, {0,1}};
         image[sr][sc] = color;
-        q.add(new int[]{sr, sc, color});
+        q.add(new int[]{sr, sc});
         while(!q.isEmpty()){
             int[] f = q.remove();
             for(int[] g : gir){
                 int r = f[0]+g[0];
                 int c = f[1]+g[1];
-                int t = f[2]+g[2];
                 if(r>=0 && r<m && c>=0 && c<n && image[r][c] == col){
-                    q.add(new int[]{r, c, t});
-                    image[r][c]=t;
+                    q.add(new int[]{r, c});
+                    image[r][c]=color;
                 }
             }
         }
