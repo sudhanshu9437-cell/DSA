@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/sudhanshu9437-cell/DSA/tree/master/1020-number-of-enclaves) |
 | [1046-last-stone-weight](https://github.com/sudhanshu9437-cell/DSA/tree/master/1046-last-stone-weight) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sudhanshu9437-cell/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1162-as-far-from-land-as-possible](https://github.com/sudhanshu9437-cell/DSA/tree/master/1162-as-far-from-land-as-possible) |
 | [1207-unique-number-of-occurrences](https://github.com/sudhanshu9437-cell/DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/sudhanshu9437-cell/DSA/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sudhanshu9437-cell/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/sudhanshu9437-cell/DSA/tree/master/0085-maximal-rectangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0542-01-matrix](https://github.com/sudhanshu9437-cell/DSA/tree/master/0542-01-matrix) |
+| [1162-as-far-from-land-as-possible](https://github.com/sudhanshu9437-cell/DSA/tree/master/1162-as-far-from-land-as-possible) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/sudhanshu9437-cell/DSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 ## Matrix
 |  |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/sudhanshu9437-cell/DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/sudhanshu9437-cell/DSA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sudhanshu9437-cell/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1162-as-far-from-land-as-possible](https://github.com/sudhanshu9437-cell/DSA/tree/master/1162-as-far-from-land-as-possible) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/sudhanshu9437-cell/DSA/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/sudhanshu9437-cell/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Design
@@ -327,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1091-shortest-path-in-binary-matrix](https://github.com/sudhanshu9437-cell/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/sudhanshu9437-cell/DSA/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/sudhanshu9437-cell/DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
+| [1162-as-far-from-land-as-possible](https://github.com/sudhanshu9437-cell/DSA/tree/master/1162-as-far-from-land-as-possible) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/sudhanshu9437-cell/DSA/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/sudhanshu9437-cell/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sudhanshu9437-cell/DSA/tree/master/1971-find-if-path-exists-in-graph) |
