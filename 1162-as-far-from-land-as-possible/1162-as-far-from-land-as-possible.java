@@ -8,6 +8,7 @@ class Solution {
             for (int j = 0; j < n; j++) {
                 if(grid[i][j] == 1){
                     q.add(new int[]{i, j, 0});
+                    visit[i][j] = true;
                 }
             }
         }
