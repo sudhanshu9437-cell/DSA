@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/sudhanshu9437-cell/DSA/tree/master/0658-find-k-closest-elements) |
 | [0733-flood-fill](https://github.com/sudhanshu9437-cell/DSA/tree/master/0733-flood-fill) |
 | [0912-sort-an-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0912-sort-an-array) |
+| [0934-shortest-bridge](https://github.com/sudhanshu9437-cell/DSA/tree/master/0934-shortest-bridge) |
 | [0973-k-closest-points-to-origin](https://github.com/sudhanshu9437-cell/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/sudhanshu9437-cell/DSA/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sudhanshu9437-cell/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/sudhanshu9437-cell/DSA/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/sudhanshu9437-cell/DSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/sudhanshu9437-cell/DSA/tree/master/0733-flood-fill) |
+| [0934-shortest-bridge](https://github.com/sudhanshu9437-cell/DSA/tree/master/0934-shortest-bridge) |
 | [0994-rotting-oranges](https://github.com/sudhanshu9437-cell/DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/sudhanshu9437-cell/DSA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sudhanshu9437-cell/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -288,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/sudhanshu9437-cell/DSA/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/sudhanshu9437-cell/DSA/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/sudhanshu9437-cell/DSA/tree/master/0841-keys-and-rooms) |
+| [0934-shortest-bridge](https://github.com/sudhanshu9437-cell/DSA/tree/master/0934-shortest-bridge) |
 | [0938-range-sum-of-bst](https://github.com/sudhanshu9437-cell/DSA/tree/master/0938-range-sum-of-bst) |
 | [1020-number-of-enclaves](https://github.com/sudhanshu9437-cell/DSA/tree/master/1020-number-of-enclaves) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/sudhanshu9437-cell/DSA/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -324,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/sudhanshu9437-cell/DSA/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/sudhanshu9437-cell/DSA/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/sudhanshu9437-cell/DSA/tree/master/0841-keys-and-rooms) |
+| [0934-shortest-bridge](https://github.com/sudhanshu9437-cell/DSA/tree/master/0934-shortest-bridge) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/sudhanshu9437-cell/DSA/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/sudhanshu9437-cell/DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/sudhanshu9437-cell/DSA/tree/master/1020-number-of-enclaves) |
