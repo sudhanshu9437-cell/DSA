@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1091-shortest-path-in-binary-matrix](https://github.com/sudhanshu9437-cell/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/sudhanshu9437-cell/DSA/tree/master/1162-as-far-from-land-as-possible) |
 | [1207-unique-number-of-occurrences](https://github.com/sudhanshu9437-cell/DSA/tree/master/1207-unique-number-of-occurrences) |
+| [1514-path-with-maximum-probability](https://github.com/sudhanshu9437-cell/DSA/tree/master/1514-path-with-maximum-probability) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/sudhanshu9437-cell/DSA/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sudhanshu9437-cell/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/sudhanshu9437-cell/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/sudhanshu9437-cell/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/sudhanshu9437-cell/DSA/tree/master/1046-last-stone-weight) |
+| [1514-path-with-maximum-probability](https://github.com/sudhanshu9437-cell/DSA/tree/master/1514-path-with-maximum-probability) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/sudhanshu9437-cell/DSA/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Monotonic Queue
@@ -564,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0841-keys-and-rooms](https://github.com/sudhanshu9437-cell/DSA/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/sudhanshu9437-cell/DSA/tree/master/0886-possible-bipartition) |
 | [1462-course-schedule-iv](https://github.com/sudhanshu9437-cell/DSA/tree/master/1462-course-schedule-iv) |
+| [1514-path-with-maximum-probability](https://github.com/sudhanshu9437-cell/DSA/tree/master/1514-path-with-maximum-probability) |
 | [1791-find-center-of-star-graph](https://github.com/sudhanshu9437-cell/DSA/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sudhanshu9437-cell/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Coloring
@@ -604,8 +607,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/sudhanshu9437-cell/DSA/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/sudhanshu9437-cell/DSA/tree/master/1514-path-with-maximum-probability) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/sudhanshu9437-cell/DSA/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/sudhanshu9437-cell/DSA/tree/master/1514-path-with-maximum-probability) |
 <!---LeetCode Topics End-->
