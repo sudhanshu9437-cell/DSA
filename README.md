@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/sudhanshu9437-cell/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/sudhanshu9437-cell/DSA/tree/master/0506-relative-ranks) |
 | [0658-find-k-closest-elements](https://github.com/sudhanshu9437-cell/DSA/tree/master/0658-find-k-closest-elements) |
+| [0743-network-delay-time](https://github.com/sudhanshu9437-cell/DSA/tree/master/0743-network-delay-time) |
 | [0912-sort-an-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/sudhanshu9437-cell/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/sudhanshu9437-cell/DSA/tree/master/1046-last-stone-weight) |
@@ -292,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/sudhanshu9437-cell/DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0684-redundant-connection](https://github.com/sudhanshu9437-cell/DSA/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/sudhanshu9437-cell/DSA/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/sudhanshu9437-cell/DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/sudhanshu9437-cell/DSA/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/sudhanshu9437-cell/DSA/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/sudhanshu9437-cell/DSA/tree/master/0841-keys-and-rooms) |
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/sudhanshu9437-cell/DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0684-redundant-connection](https://github.com/sudhanshu9437-cell/DSA/tree/master/0684-redundant-connection) |
 | [0733-flood-fill](https://github.com/sudhanshu9437-cell/DSA/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/sudhanshu9437-cell/DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/sudhanshu9437-cell/DSA/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/sudhanshu9437-cell/DSA/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/sudhanshu9437-cell/DSA/tree/master/0841-keys-and-rooms) |
@@ -555,6 +558,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0310-minimum-height-trees](https://github.com/sudhanshu9437-cell/DSA/tree/master/0310-minimum-height-trees) |
 | [0547-number-of-provinces](https://github.com/sudhanshu9437-cell/DSA/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/sudhanshu9437-cell/DSA/tree/master/0684-redundant-connection) |
+| [0743-network-delay-time](https://github.com/sudhanshu9437-cell/DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/sudhanshu9437-cell/DSA/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/sudhanshu9437-cell/DSA/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/sudhanshu9437-cell/DSA/tree/master/0841-keys-and-rooms) |
@@ -596,4 +600,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/sudhanshu9437-cell/DSA/tree/master/1021-remove-outermost-parentheses) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/sudhanshu9437-cell/DSA/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/sudhanshu9437-cell/DSA/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
