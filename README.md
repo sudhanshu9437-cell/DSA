@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/sudhanshu9437-cell/DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1514-path-with-maximum-probability](https://github.com/sudhanshu9437-cell/DSA/tree/master/1514-path-with-maximum-probability) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/sudhanshu9437-cell/DSA/tree/master/1559-detect-cycles-in-2d-grid) |
+| [1631-path-with-minimum-effort](https://github.com/sudhanshu9437-cell/DSA/tree/master/1631-path-with-minimum-effort) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sudhanshu9437-cell/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/sudhanshu9437-cell/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/sudhanshu9437-cell/DSA/tree/master/1944-number-of-visible-people-in-a-queue) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1091-shortest-path-in-binary-matrix](https://github.com/sudhanshu9437-cell/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/sudhanshu9437-cell/DSA/tree/master/1162-as-far-from-land-as-possible) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/sudhanshu9437-cell/DSA/tree/master/1559-detect-cycles-in-2d-grid) |
+| [1631-path-with-minimum-effort](https://github.com/sudhanshu9437-cell/DSA/tree/master/1631-path-with-minimum-effort) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/sudhanshu9437-cell/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## Design
 |  |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/sudhanshu9437-cell/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/sudhanshu9437-cell/DSA/tree/master/1046-last-stone-weight) |
 | [1514-path-with-maximum-probability](https://github.com/sudhanshu9437-cell/DSA/tree/master/1514-path-with-maximum-probability) |
+| [1631-path-with-minimum-effort](https://github.com/sudhanshu9437-cell/DSA/tree/master/1631-path-with-minimum-effort) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/sudhanshu9437-cell/DSA/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Monotonic Queue
@@ -309,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/sudhanshu9437-cell/DSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1462-course-schedule-iv](https://github.com/sudhanshu9437-cell/DSA/tree/master/1462-course-schedule-iv) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/sudhanshu9437-cell/DSA/tree/master/1559-detect-cycles-in-2d-grid) |
+| [1631-path-with-minimum-effort](https://github.com/sudhanshu9437-cell/DSA/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sudhanshu9437-cell/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
@@ -353,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1162-as-far-from-land-as-possible](https://github.com/sudhanshu9437-cell/DSA/tree/master/1162-as-far-from-land-as-possible) |
 | [1462-course-schedule-iv](https://github.com/sudhanshu9437-cell/DSA/tree/master/1462-course-schedule-iv) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/sudhanshu9437-cell/DSA/tree/master/1559-detect-cycles-in-2d-grid) |
+| [1631-path-with-minimum-effort](https://github.com/sudhanshu9437-cell/DSA/tree/master/1631-path-with-minimum-effort) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/sudhanshu9437-cell/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sudhanshu9437-cell/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
@@ -459,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sudhanshu9437-cell/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/sudhanshu9437-cell/DSA/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/sudhanshu9437-cell/DSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [1631-path-with-minimum-effort](https://github.com/sudhanshu9437-cell/DSA/tree/master/1631-path-with-minimum-effort) |
 ## Sorting
 |  |
 | ------- |
@@ -551,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0886-possible-bipartition](https://github.com/sudhanshu9437-cell/DSA/tree/master/0886-possible-bipartition) |
 | [1020-number-of-enclaves](https://github.com/sudhanshu9437-cell/DSA/tree/master/1020-number-of-enclaves) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/sudhanshu9437-cell/DSA/tree/master/1559-detect-cycles-in-2d-grid) |
+| [1631-path-with-minimum-effort](https://github.com/sudhanshu9437-cell/DSA/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sudhanshu9437-cell/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
@@ -613,4 +620,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0743-network-delay-time](https://github.com/sudhanshu9437-cell/DSA/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/sudhanshu9437-cell/DSA/tree/master/1514-path-with-maximum-probability) |
+| [1631-path-with-minimum-effort](https://github.com/sudhanshu9437-cell/DSA/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
