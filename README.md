@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/sudhanshu9437-cell/DSA/tree/master/0085-maximal-rectangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0542-01-matrix](https://github.com/sudhanshu9437-cell/DSA/tree/master/0542-01-matrix) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/sudhanshu9437-cell/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1162-as-far-from-land-as-possible](https://github.com/sudhanshu9437-cell/DSA/tree/master/1162-as-far-from-land-as-possible) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/sudhanshu9437-cell/DSA/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 ## Matrix
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/sudhanshu9437-cell/DSA/tree/master/0506-relative-ranks) |
 | [0658-find-k-closest-elements](https://github.com/sudhanshu9437-cell/DSA/tree/master/0658-find-k-closest-elements) |
 | [0743-network-delay-time](https://github.com/sudhanshu9437-cell/DSA/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/sudhanshu9437-cell/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0912-sort-an-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/sudhanshu9437-cell/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/sudhanshu9437-cell/DSA/tree/master/1046-last-stone-weight) |
@@ -300,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/sudhanshu9437-cell/DSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/sudhanshu9437-cell/DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/sudhanshu9437-cell/DSA/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/sudhanshu9437-cell/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/sudhanshu9437-cell/DSA/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/sudhanshu9437-cell/DSA/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/sudhanshu9437-cell/DSA/tree/master/0886-possible-bipartition) |
@@ -344,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/sudhanshu9437-cell/DSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/sudhanshu9437-cell/DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/sudhanshu9437-cell/DSA/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/sudhanshu9437-cell/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/sudhanshu9437-cell/DSA/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/sudhanshu9437-cell/DSA/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/sudhanshu9437-cell/DSA/tree/master/0886-possible-bipartition) |
@@ -569,6 +573,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/sudhanshu9437-cell/DSA/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/sudhanshu9437-cell/DSA/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/sudhanshu9437-cell/DSA/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/sudhanshu9437-cell/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/sudhanshu9437-cell/DSA/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/sudhanshu9437-cell/DSA/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/sudhanshu9437-cell/DSA/tree/master/0886-possible-bipartition) |
@@ -614,6 +619,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/sudhanshu9437-cell/DSA/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/sudhanshu9437-cell/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1514-path-with-maximum-probability](https://github.com/sudhanshu9437-cell/DSA/tree/master/1514-path-with-maximum-probability) |
 ## Dijkstra's Algorithm
 |  |
