@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/sudhanshu9437-cell/DSA/tree/master/0542-01-matrix) |
 | [0658-find-k-closest-elements](https://github.com/sudhanshu9437-cell/DSA/tree/master/0658-find-k-closest-elements) |
 | [0733-flood-fill](https://github.com/sudhanshu9437-cell/DSA/tree/master/0733-flood-fill) |
+| [0881-boats-to-save-people](https://github.com/sudhanshu9437-cell/DSA/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0912-sort-an-array) |
 | [0934-shortest-bridge](https://github.com/sudhanshu9437-cell/DSA/tree/master/0934-shortest-bridge) |
 | [0973-k-closest-points-to-origin](https://github.com/sudhanshu9437-cell/DSA/tree/master/0973-k-closest-points-to-origin) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/sudhanshu9437-cell/DSA/tree/master/0134-gas-station) |
+| [0881-boats-to-save-people](https://github.com/sudhanshu9437-cell/DSA/tree/master/0881-boats-to-save-people) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/2208-minimum-operations-to-halve-array-sum) |
 ## Sliding Window
 |  |
@@ -490,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/sudhanshu9437-cell/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/sudhanshu9437-cell/DSA/tree/master/0506-relative-ranks) |
 | [0658-find-k-closest-elements](https://github.com/sudhanshu9437-cell/DSA/tree/master/0658-find-k-closest-elements) |
+| [0881-boats-to-save-people](https://github.com/sudhanshu9437-cell/DSA/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/sudhanshu9437-cell/DSA/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -519,6 +522,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/sudhanshu9437-cell/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sudhanshu9437-cell/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0658-find-k-closest-elements](https://github.com/sudhanshu9437-cell/DSA/tree/master/0658-find-k-closest-elements) |
+| [0881-boats-to-save-people](https://github.com/sudhanshu9437-cell/DSA/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -665,4 +669,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/sudhanshu9437-cell/DSA/tree/master/0075-sort-colors) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/sudhanshu9437-cell/DSA/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
