@@ -1,10 +1,14 @@
-class Pair {
+class Pair implements Comparable<Pair> {
     int r, d, c;
 
     Pair(int r, int d, int c) {
         this.r = r;
         this.d = d;
         this.c = c;
+    }
+
+    public int compareTo(Pair p) {
+        return Integer.compare(this.d, p.d);
     }
 }
 
@@ -23,13 +27,11 @@ class Solution {
 
         int[][] dist = new int[n][k + 2];
 
-        for (int[] row : dist) {
-            Arrays.fill(row, Integer.MAX_VALUE);
+        for (int i = 0; i < n; i++) {
+            Arrays.fill(dist[i], Integer.MAX_VALUE);
         }
 
-        PriorityQueue<Pair> pq = new PriorityQueue<>(
-            (a, b) -> Integer.compare(a.d, b.d)
-        );
+        PriorityQueue<Pair> pq = new PriorityQueue<>();
 
         dist[src][0] = 0;
         pq.add(new Pair(src, 0, 0));
