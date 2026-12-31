@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/sudhanshu9437-cell/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/sudhanshu9437-cell/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/sudhanshu9437-cell/DSA/tree/master/0658-find-k-closest-elements) |
+| [0724-find-pivot-index](https://github.com/sudhanshu9437-cell/DSA/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/sudhanshu9437-cell/DSA/tree/master/0733-flood-fill) |
 | [0881-boats-to-save-people](https://github.com/sudhanshu9437-cell/DSA/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0912-sort-an-array) |
@@ -700,5 +701,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/sudhanshu9437-cell/DSA/tree/master/0238-product-of-array-except-self) |
 | [0525-contiguous-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/sudhanshu9437-cell/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/sudhanshu9437-cell/DSA/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
