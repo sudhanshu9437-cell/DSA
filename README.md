@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0454-4sum-ii](https://github.com/sudhanshu9437-cell/DSA/tree/master/0454-4sum-ii) |
 | [0463-island-perimeter](https://github.com/sudhanshu9437-cell/DSA/tree/master/0463-island-perimeter) |
 | [0506-relative-ranks](https://github.com/sudhanshu9437-cell/DSA/tree/master/0506-relative-ranks) |
+| [0525-contiguous-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0525-contiguous-array) |
 | [0542-01-matrix](https://github.com/sudhanshu9437-cell/DSA/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/sudhanshu9437-cell/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/sudhanshu9437-cell/DSA/tree/master/0643-maximum-average-subarray-i) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/sudhanshu9437-cell/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/sudhanshu9437-cell/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [0454-4sum-ii](https://github.com/sudhanshu9437-cell/DSA/tree/master/0454-4sum-ii) |
+| [0525-contiguous-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/sudhanshu9437-cell/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/sudhanshu9437-cell/DSA/tree/master/0771-jewels-and-stones) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/sudhanshu9437-cell/DSA/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -694,6 +696,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0525-contiguous-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/sudhanshu9437-cell/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
