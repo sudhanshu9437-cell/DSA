@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sudhanshu9437-cell/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/sudhanshu9437-cell/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/sudhanshu9437-cell/DSA/tree/master/0042-trapping-rain-water) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/sudhanshu9437-cell/DSA/tree/master/0011-container-with-most-water) |
 | [0134-gas-station](https://github.com/sudhanshu9437-cell/DSA/tree/master/0134-gas-station) |
 | [0881-boats-to-save-people](https://github.com/sudhanshu9437-cell/DSA/tree/master/0881-boats-to-save-people) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/2208-minimum-operations-to-halve-array-sum) |
@@ -547,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/sudhanshu9437-cell/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/0018-4sum) |
 | [0042-trapping-rain-water](https://github.com/sudhanshu9437-cell/DSA/tree/master/0042-trapping-rain-water) |
