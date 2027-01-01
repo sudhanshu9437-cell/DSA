@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/sudhanshu9437-cell/DSA/tree/master/0658-find-k-closest-elements) |
 | [0724-find-pivot-index](https://github.com/sudhanshu9437-cell/DSA/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/sudhanshu9437-cell/DSA/tree/master/0733-flood-fill) |
+| [0735-asteroid-collision](https://github.com/sudhanshu9437-cell/DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/sudhanshu9437-cell/DSA/tree/master/0739-daily-temperatures) |
 | [0881-boats-to-save-people](https://github.com/sudhanshu9437-cell/DSA/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/sudhanshu9437-cell/DSA/tree/master/0912-sort-an-array) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/sudhanshu9437-cell/DSA/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/sudhanshu9437-cell/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sudhanshu9437-cell/DSA/tree/master/0232-implement-queue-using-stacks) |
+| [0735-asteroid-collision](https://github.com/sudhanshu9437-cell/DSA/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/sudhanshu9437-cell/DSA/tree/master/0739-daily-temperatures) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sudhanshu9437-cell/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/sudhanshu9437-cell/DSA/tree/master/1021-remove-outermost-parentheses) |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/sudhanshu9437-cell/DSA/tree/master/0735-asteroid-collision) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sudhanshu9437-cell/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/sudhanshu9437-cell/DSA/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Greedy
