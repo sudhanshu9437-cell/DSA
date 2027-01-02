@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/sudhanshu9437-cell/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/sudhanshu9437-cell/DSA/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/sudhanshu9437-cell/DSA/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2073-time-needed-to-buy-tickets](https://github.com/sudhanshu9437-cell/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/sudhanshu9437-cell/DSA/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/sudhanshu9437-cell/DSA/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Stack
@@ -162,12 +163,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/sudhanshu9437-cell/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/sudhanshu9437-cell/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sudhanshu9437-cell/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/sudhanshu9437-cell/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 ## Simulation
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/sudhanshu9437-cell/DSA/tree/master/0735-asteroid-collision) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/sudhanshu9437-cell/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sudhanshu9437-cell/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/sudhanshu9437-cell/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/sudhanshu9437-cell/DSA/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Greedy
 |  |
